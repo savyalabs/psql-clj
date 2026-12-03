@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.4.8] - 2026-12-03
+
+### Changed
+- `psql-clj`: no code changes; version bump required to tag the companion release below.
+
+## [3.0.7] - 2026-12-03
+
+### Changed
+- `psql-clj-aws`: bump `software.amazon.awssdk/rds` to 2.59.13.
+
 ## [2.4.7] - 2026-11-25
 
 ### Changed
