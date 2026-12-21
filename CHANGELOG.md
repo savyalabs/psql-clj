@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.4.11] - 2026-12-21
+
+### Changed
+- `psql-clj`: bump `hikari-cp` to 4.1.1.
+
+## [3.0.10] - 2026-12-21
+
+### Changed
+- `psql-clj-aws`: bump `software.amazon.awssdk/rds` to 2.61.4.
+
 ## [2.4.10] - 2026-12-14
 
 ### Changed
